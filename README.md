@@ -34,4 +34,3 @@ ORCID: https://orcid.org/0000-0002-2829-8553
 
 [14] Shuying Huang, Xueqiang Wu, Yong Yang, Weiguo Wan, and Xiaozheng Wang. "A dual-encoder network based on multi-layer feature fusion for infrared and visible image fusion." *International Journal of Machine Learning and Cybernetics*, vol. 15, pp. 4511–4520, 2024. [Paper](https://doi.org/10.1007/s13042-024-02162-y) · [Code](https://github.com/yotick/IJMLC)
 
-Note: [14] is listed because a matching repository exists under this account, but the journal author list does not include Hangyuan Lu. Please confirm before publishing. The account also includes `DF5T`, which is a fork of `dumengze/DF5T` and is therefore not listed as a publication.
